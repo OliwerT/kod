@@ -1,0 +1,1 @@
+#define ENABLE_NEW_SOCKET_VALUE /// < New Socket from item_proto official and random attack
